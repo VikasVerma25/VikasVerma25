@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Vikas 👋
 
-<!--
-**VikasVerma25/VikasVerma25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer with 4+ years of experience.
 
-Here are some ideas to get you started:
+## Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Flask
+- Docker
+- Kubernetes
+- Elasticsearch
+- MongoDB
+- MQTT
+
+## Interests
+
+- Backend Engineering
+- System Design
+- Performance Optimization
+- Real-Time Systems
+
+## Profiles
+
+🔗 [LinkedIn](linkedin.com/in/vikas-verma-4a02b51a2)
+
+🧩 [LeetCode](https://leetcode.com/u/vikas_verma/)
+
+🧑🏻‍💻 [HackerRank](https://www.hackerrank.com/profile/vikasverma250999)
+
+📝 [Medium](https://vikasverma250999.medium.com/)
