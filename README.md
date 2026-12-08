@@ -26,6 +26,15 @@ I build backend systems for real-time processing, with a focus on multithreaded 
   <a href="https://github.com/VikasVerma25?tab=repositories"><img src="assets/stats.svg" alt="4+ years in backend · all-time GitHub contributions · public repositories" width="100%"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/VikasVerma25">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VikasVerma25/VikasVerma25/output/snake-dark.svg">
+      <img src="https://raw.githubusercontent.com/VikasVerma25/VikasVerma25/output/snake-light.svg" alt="Snake eating Vikas's GitHub contribution graph" width="100%">
+    </picture>
+  </a>
+</p>
+
 > 🔭 **Currently exploring** · System design, distributed applications, and backend scalability.
 
 <p>
