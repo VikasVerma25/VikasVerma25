@@ -14,7 +14,7 @@ I build backend systems for real-time processing, with a focus on multithreaded 
 
 | Years in backend | All-time GitHub contributions | Public repositories |
 | :---: | :---: | :---: |
-| **4+** | **4,697** | **22** |
+| **4+** | **4,699** | **22** |
 
 **Currently exploring** · System design, distributed applications, and backend scalability.
 
