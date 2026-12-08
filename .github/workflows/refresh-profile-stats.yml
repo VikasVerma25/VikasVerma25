@@ -1,0 +1,85 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh README counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from datetime import date
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          owner = os.environ["GITHUB_REPOSITORY_OWNER"]
+
+          def read(url, headers=None):
+              request = Request(url, headers={"User-Agent": "profile-stats", **(headers or {})})
+              with urlopen(request, timeout=25) as response:
+                  return response.read().decode("utf-8")
+
+          profile = json.loads(read(f"https://api.github.com/users/{owner}", {
+              "Accept": "application/vnd.github+json",
+              "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+          }))
+
+          # Sum non-overlapping calendar years from the same public calendar
+          # used on the profile, including activity GitHub displays anonymously.
+          total = 0
+          for year in range(int(profile["created_at"][:4]), date.today().year + 1):
+              page = read(f"https://github.com/users/{owner}/contributions"
+                          f"?from={year}-01-01&to={year}-12-31")
+              heading = re.search(
+                  r'<h2\b[^>]*\bid="js-contribution-activity-description"[^>]*>(.*?)</h2>',
+                  page, re.DOTALL,
+              )
+              label = " ".join(heading[1].split()) if heading else ""
+              count = re.fullmatch(rf"(No|[\d,]+) contributions? in {year}", label)
+              if not count:
+                  raise ValueError(f"GitHub did not return the expected calendar total for {year}")
+              total += 0 if count[1] == "No" else int(count[1].replace(",", ""))
+
+          path = Path("README.md")
+          previous = path.read_text(encoding="utf-8")
+          updated, matches = re.subn(
+              r"(?m)(^\| Years in backend \| All-time GitHub contributions \| Public repositories \|\n"
+              r"\| :---: \| :---: \| :---: \|\n\| \*\*[^*\n]+\*\* \| )"
+              r"\*\*[\d,]+\*\* \| \*\*[\d,]+\*\* \|$",
+              lambda match: f"{match[1]}**{total:,}** | **{profile['public_repos']:,}** |",
+              previous,
+          )
+          if matches != 1:
+              raise ValueError("Expected exactly one profile stats table in README.md")
+          if updated != previous:
+              path.write_text(updated, encoding="utf-8")
+          print(f"All-time contributions: {total:,}; public repositories: {profile['public_repos']:,}")
+          PY
+      - name: Commit updated counts
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Refresh profile stats'
+          git push
