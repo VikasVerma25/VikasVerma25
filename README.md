@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Vikas Verma — Python Backend Engineer building real-time, multithreaded pipelines" width="100%">
+  <a href="https://github.com/VikasVerma25"><img src="assets/header.svg" alt="Vikas Verma — Python Backend Engineer building real-time, multithreaded pipelines" width="100%"></a>
 </p>
 
 I build backend systems for real-time processing, with a focus on multithreaded pipelines and performance.
@@ -13,17 +13,17 @@ I build backend systems for real-time processing, with a focus on multithreaded 
 ## Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"></a>
+  <a href="https://www.elastic.co/elasticsearch"><img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch"></a>
+  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"></a>
+  <a href="https://mqtt.org/"><img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"></a>
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="4+ years in backend · all-time GitHub contributions · public repositories" width="100%">
+  <a href="https://github.com/VikasVerma25?tab=repositories"><img src="assets/stats.svg" alt="4+ years in backend · all-time GitHub contributions · public repositories" width="100%"></a>
 </p>
 
 > 🔭 **Currently exploring** · System design, distributed applications, and backend scalability.
