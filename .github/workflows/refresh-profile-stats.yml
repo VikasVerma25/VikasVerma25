@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
-      - name: Refresh README counts
+      - name: Refresh profile stats card
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -58,28 +58,26 @@ jobs:
                   raise ValueError(f"GitHub did not return the expected calendar total for {year}")
               total += 0 if count[1] == "No" else int(count[1].replace(",", ""))
 
-          path = Path("README.md")
-          previous = path.read_text(encoding="utf-8")
-          updated, matches = re.subn(
-              r"(?m)(^\| Years in backend \| All-time GitHub contributions \| Public repositories \|\n"
-              r"\| :---: \| :---: \| :---: \|\n\| \*\*[^*\n]+\*\* \| )"
-              r"\*\*[\d,]+\*\* \| \*\*[\d,]+\*\* \|$",
-              lambda match: f"{match[1]}**{total:,}** | **{profile['public_repos']:,}** |",
-              previous,
-          )
-          if matches != 1:
-              raise ValueError("Expected exactly one profile stats table in README.md")
-          if updated != previous:
-              path.write_text(updated, encoding="utf-8")
+          path = Path("assets/stats.svg")
+          updated = path.read_text(encoding="utf-8")
+          for element, value in (("contributions", total), ("repositories", profile["public_repos"])):
+              updated, matches = re.subn(
+                  rf'(<text[^>]*id="{element}"[^>]*>)[\d,]+(</text>)',
+                  lambda match: f"{match[1]}{value:,}{match[2]}",
+                  updated,
+              )
+              if matches != 1:
+                  raise ValueError(f"Expected exactly one #{element} counter in {path}")
+          path.write_text(updated, encoding="utf-8")
           print(f"All-time contributions: {total:,}; public repositories: {profile['public_repos']:,}")
           PY
       - name: Commit updated counts
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- assets/stats.svg; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add assets/stats.svg
           git commit -m 'Refresh profile stats'
           git push
