@@ -1,28 +1,21 @@
-# Hi, I'm Vikas 👋
+# Python Backend Engineer
 
-Backend Software Engineer with 4+ years of experience building production backend systems for computer vision applications.
+I build backend systems for real-time processing, with a focus on multithreaded pipelines and performance.
 
 ## What I do
 
-- Build Python backend services
-- Design multithreaded processing pipelines
-- Develop REST APIs
-- Optimize performance for real-time systems
-- Deploy applications using Docker & Kubernetes
+| Processing | Interfaces | Deployment |
+| --- | --- | --- |
+| Design multithreaded pipelines and optimize real-time performance. | Build Python backend services and develop REST APIs. | Deploy applications with Docker and Kubernetes. |
 
-## Tech Stack
+## Tech stack
 
-Python • Flask • Docker • Kubernetes • Elasticsearch • MongoDB • MQTT
+`Python` · `Flask` · `Docker` · `Kubernetes` · `Elasticsearch` · `MongoDB` · `MQTT`
 
-## Currently Learning
+| Years in backend | All-time GitHub contributions | Public repositories |
+| :---: | :---: | :---: |
+| **4+** | **4,697** | **22** |
 
-- System Design
-- Distributed Applications
-- Backend Scalability
+**Currently exploring** · System design, distributed applications, and backend scalability.
 
-## Profiles
-
-🔗 [LinkedIn](linkedin.com/in/vikas-verma-4a02b51a2)
-🧩 [LeetCode](https://leetcode.com/u/vikas_verma/)
-🧑🏻‍💻 [HackerRank](https://www.hackerrank.com/profile/vikasverma250999)
-📝 [Medium](https://vikasverma250999.medium.com/)
+[LinkedIn](https://www.linkedin.com/in/vikas-verma-4a02b51a2/) · [LeetCode](https://leetcode.com/u/vikas_verma/) · [HackerRank](https://www.hackerrank.com/profile/vikasverma250999) · [Medium](https://vikasverma250999.medium.com/)
