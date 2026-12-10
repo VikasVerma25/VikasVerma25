@@ -43,3 +43,6 @@ I build backend systems for real-time processing, with a focus on multithreaded 
   <a href="https://www.hackerrank.com/profile/vikasverma250999"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
   <a href="https://vikasverma250999.medium.com/"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
+
+<!-- Hidden profile view counter: counts every visit. To show it, change width/height to "auto" or remove them. -->
+<img src="https://komarev.com/ghpvc/?username=VikasVerma25" alt="" width="0" height="0">
