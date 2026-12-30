@@ -10,7 +10,7 @@ fast, hold up under load, and are easy to run.
 ## Things I enjoy working on
 
 <p align="center">
-  <img src="assets/focus.svg" width="100%" alt="Concurrency: threads, queues, backpressure, and designs where the slow part never blocks everything else. Performance: profiling first, then doing less work: sharing what can be shared, caching what's worth caching, and skipping what isn't needed. Data stores: choosing the right one, keeping schemas and indexes lean, and migrating live data without anyone noticing. APIs and services: clear contracts, streaming when it helps, and sensible behaviour when things go wrong. Shipping: small, reproducible containers, simple deployments, and setups that are easy to debug in production.">
+  <a href="#things-i-enjoy-working-on"><img src="assets/focus.svg" width="100%" alt="Concurrency: threads, queues, backpressure, and designs where the slow part never blocks everything else. Performance: profiling first, then doing less work: sharing what can be shared, caching what's worth caching, and skipping what isn't needed. Data stores: choosing the right one, keeping schemas and indexes lean, and migrating live data without anyone noticing. APIs and services: clear contracts, streaming when it helps, and sensible behaviour when things go wrong. Shipping: small, reproducible containers, simple deployments, and setups that are easy to debug in production."></a>
 </p>
 
 ## Tools I reach for
@@ -51,7 +51,7 @@ fast, hold up under load, and are easy to run.
 </p>
 
 <p align="center">
-  <img src="assets/now.svg" width="100%" alt="Currently poking at: distributed systems and system design.">
+  <a href="https://github.com/VikasVerma25"><img src="assets/now.svg" width="100%" alt="Currently poking at: distributed systems and system design."></a>
 </p>
 
 <p align="center">
