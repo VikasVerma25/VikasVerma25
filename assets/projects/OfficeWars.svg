@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t">
+  <title id="t">OfficeWars: A 2D fighting game where deadlines explode and deployments go out on Fridays. Made with Godot, just for fun.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#141b34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .flow { stroke-dasharray: 6 8; animation: flow 1.2s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .p2 { animation-delay: .4s } .p3 { animation-delay: .8s }
+    @keyframes flow { to { stroke-dashoffset: -14; } }
+    @keyframes pulse { 50% { opacity: .35; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .flow, .pulse, .blink, .swing, .rise { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="599" height="199" rx="16" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="0.5" y="0.5" width="599" height="199" rx="16" fill="url(#grid)"/>
+  <rect x="0" y="0" width="5" height="200" rx="2.5" fill="url(#accent)"/>
+  <path d="M26 34 l8 -6 l-8 -6" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="36" class="mono" font-size="24" font-weight="700" fill="#f1f5f9">OfficeWars</text>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"><path d="M560 22H574V36M574 22L556 40"/></g>
+  <text x="26" y="76" font-size="20" fill="#cbd5e1"><tspan x="26" dy="0">A 2D fighting game where deadlines explode and</tspan><tspan x="26" dy="28">deployments go out on Fridays. Made with</tspan><tspan x="26" dy="28">Godot, just for fun.</tspan></text>
+  <circle cx="32" cy="176" r="7" fill="#5d9bd5"/>
+  <text x="47" y="182" font-size="17" fill="#94a3b8">GDScript</text>
+</svg>
